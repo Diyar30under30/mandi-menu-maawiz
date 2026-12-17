@@ -1,0 +1,11 @@
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
+_shots/
+.impeccable/critique/
+.impeccable/audit/
+.impeccable/hook.cache.json
+.gstack/
+
+.vercel
