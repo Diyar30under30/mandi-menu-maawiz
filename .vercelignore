@@ -3,3 +3,4 @@
 _shots/
 node_modules/
 .vercel/
+.env*

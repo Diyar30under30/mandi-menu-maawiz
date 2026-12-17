@@ -9,3 +9,4 @@ _shots/
 .gstack/
 
 .vercel
+.env*
